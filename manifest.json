@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "گیم‌رو | مرجع بازی‌شناسی",
+  "short_name": "گیم‌رو",
+  "description": "گیم‌رو؛ مرجع فارسی معرفی و بازی‌شناسی بازی‌های جهان.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
